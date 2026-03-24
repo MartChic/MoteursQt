@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/phi.png</file>
+        <file>images/psi.png</file>
+        <file>images/theta.png</file>
+        <file>images/z.png</file>
+        <file>images/balayage.png</file>
+        <file>images/canalisation.png</file>
+    </qresource>
+</RCC>
